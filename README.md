@@ -1,8 +1,17 @@
 # Avaliação AV03 — Machine Learning Aplicado
 
-**Curso Técnico de Nível Médio em Inteligência Artificial — CETAM**  
-**Turma:** 2026/1 · **Turno:** Noturno · **Professora:** Priscila Gonçalves  
-**Aluno(a):** preencher · **Data:** preencher
+| Campo | Informação |
+|---|---|
+| **Instituição** | CETAM — Centro de Educação Tecnológica do Amazonas (Manaus - AM) |
+| **Curso** | Técnico de Nível Médio em Inteligência Artificial |
+| **Componente Curricular** | Machine Learning Aplicado — 60h |
+| **Professora** | Priscila Gonçalves |
+| **Aluno 1** |Wemerson Morais  |
+| **Aluno 2** |Afranio Lázaro  |
+| **Aluno 3** |Evaldo Batista  |
+| **Turma / Turno** | 2026/1 — Noturno |
+| **Avaliação** | AV03 — Caderno de 20 Questões + Notebook Colab + Entrega Técnica GitHub |
+| **Semente de Reprodutibilidade** | `SEED = 42` |
 
 ## Apresentação
 
